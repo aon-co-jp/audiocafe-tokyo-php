@@ -10,7 +10,7 @@ PHP製のマルチコンテンツサイト。IT/建築系求人情報(`aruaru`)�
 - `aruaru/` — IT・建築系求人情報。日本語版 + 11言語(EN/KO/ZH-CN/ZH-TW/RU/UK/DE/IT/FR/AR/FA)の翻訳版
 - `aruaru-lady/` — 女性向け求人・夜間エンターテインメント情報。同じく12言語対応
 - `rakuten-mobile/` — 楽天モバイル関連情報の自動クロール・キャッシュ表示
-- `top/` — 会社案内(MASAHIRO ISHIZUKA・aon CEO)
+- `top/` — 会社案内
 - `cancer/`, `world/`, `video/` — その他コンテンツページ
 
 ## 多言語対応
