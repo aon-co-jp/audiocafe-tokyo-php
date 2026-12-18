@@ -1612,6 +1612,12 @@ function forceRootHome(e){
     <span style="font-size:.72rem;font-weight:700;color:#cbd5e1;white-space:nowrap">シリーズ</span>
     <span id="ytSeriesBtns"></span>
   </div>
+  <div class="top-intro" style="margin:1rem auto;padding:.8rem 1rem;max-width:42rem;text-align:left;line-height:1.8;font-size:1rem;background:rgba(15,23,42,.82);border-radius:.75rem">
+    <p style="margin:0 0 .5rem">私、MASAHIRO ISHIZUKAはAIを使用するWEBやスマホアプリプログラマーもしくは経営者としてフルリモート希望で就職活動中です。</p>
+    <p style="margin:0 0 .5rem">クリックでダウンロード可能となっております。</p>
+    <p style="margin:0"><a href="https://drive.google.com/file/d/1NKE2j3EiH669cl5rY1oDrAXJHIXAKL5L/view?usp=sharing" target="_blank" rel="noopener noreferrer">履歴書 PDF</a>　<a href="https://docs.google.com/spreadsheets/d/1SYTQ2EmW2kLg7-5PYDW7RtRNfuhQDPGv/edit?usp=sharing&amp;ouid=113617218640245176530&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">履歴書 EXCEL</a><br>
+    <a href="https://drive.google.com/file/d/16NYmDWoATbw8FnEcdOvzB4QVEc-dxY98/view?usp=sharing" target="_blank" rel="noopener noreferrer">職歴書 PDF</a>　<a href="https://docs.google.com/spreadsheets/d/1lEZA67cgn9St59s_G81ALTynzTAlTc2U/edit?usp=sharing&amp;ouid=113617218640245176530&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">職歴書 EXCEL</a></p>
+  </div>
   <div class="yt-wp-corner" id="ytWallpaperCorner">
     <span class="yt-wp-head">🎁 無料 スマホ壁紙コーナー</span>
     <span class="yt-wp-hint">画像をタップで原寸表示 →「⬇ 保存」または画像長押しで端末に保存できます。</span>
